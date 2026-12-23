@@ -1,0 +1,4 @@
+,reviews,frauds_caught,prevented,review_cost,net_benefit
+A_cost_rule,8711.0,857.0,950470.0,130665.0,819805.0
+B_cap_by_el,1200.0,318.0,516560.0,18000.0,498560.0
+C_top_by_prob,1200.0,360.0,441050.0,18000.0,423050.0

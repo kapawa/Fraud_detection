@@ -1,0 +1,2 @@
+n,n_fraud,k,pr_auc,roc_auc,recall_at_fpr,precision_at_k,recall_at_k,lift_at_k,exposure_caught,exposure_total_fraud,exposure_caught_pct
+96843,1428,1200,0.21845734989441257,0.8957259647557604,0.5588235294117647,0.3,0.25210084033613445,20.34516806722689,441050.0,1162840.0,0.37928691823466687
