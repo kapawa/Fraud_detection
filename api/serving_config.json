@@ -1,0 +1,17 @@
+{
+  "model_version": "xgb-final-2026-12",
+  "model_file": "xgb_final.joblib",
+  "calibrator_file": "platt_cal_xgb_final.joblib",
+  "trained_on": "months 0-4",
+  "calibrated_on": "month 5",
+  "review_cost_usd": 15.0,
+  "loss_fraction": 1.0,
+  "stop_rate": 1.0,
+  "expected_loss_capacity_threshold_usd": 166.14360277528326,
+  "capacity_alerts_per_month": 1200,
+  "library_versions": {
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.4.1"
+  },
+  "notes": "Thresholds are set on validation volume; refit the calibrator and recompute monthly."
+}
